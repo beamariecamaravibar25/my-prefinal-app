@@ -8,7 +8,7 @@ function App() {
     <div className="App">
       <header className="app-header">
         <h1> Product Management App</h1>
-        <p>View, manage, and compute totals for your productd.</p>
+        <p>View, manage, and compute totals for your product.</p>
       </header>
         
       <main>
